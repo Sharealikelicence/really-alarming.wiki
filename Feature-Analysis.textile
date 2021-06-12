@@ -1,0 +1,111 @@
+h1. Feature List
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Feature</th>
+            <th>Impact (0-10)</th>
+            <th>Difficulty (0-10)</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>1</strong></td>
+            <td>Digital clock</td>
+            <td>10</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td><strong>2</strong></td>
+            <td>Day-of-week alarms</td>
+            <td>10</td>
+            <td>4</td>
+        </tr>
+        <tr>
+            <td><strong>3</strong></td>
+            <td>Date</td>
+            <td>3</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td><strong>4</strong></td>
+            <td>Weather forecast (Connect to weather service)</td>
+            <td>2</td>
+            <td>4</td>
+        </tr>
+        <tr>
+            <td><strong>5</strong></td>
+            <td>Customisable clock faces</td>
+            <td>4</td>
+            <td>6</td>
+        </tr>
+        <tr>
+            <td><strong>6</strong></td>
+            <td>WiFi config page</td>
+            <td>10</td>
+            <td>4</td>
+        </tr>
+        <tr>
+            <td><strong>7</strong></td>
+            <td>Display light</td>
+            <td>10</td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td><strong>8</strong></td>
+            <td>Custom alarm tones</td>
+            <td>8</td>
+            <td>5</td>
+        </tr>
+    </tbody>
+</table>
+h1. Decision Matrix
+
+<table>
+    <tbody>
+        <tr>
+            <td rowspan="2" colspan="2"></td>
+            <th colspan="2">Difficulty</th>
+        </tr>
+        <tr>
+            <td>low (0-4)</td>
+            <td>high (5-10)</td>
+        </tr>
+        <tr>
+            <th rowspan="2">Impact</th>
+            <td>high (5-10)</td>
+            <td>
+                <h3>Immediate</h3>
+                <ul>
+                    <li>Digital clock</li>
+                    <li>Day-of-week alarm</li>
+                    <li>WiFi config page</li>
+                    <li>Display light</li>
+                </ul>
+            </td>
+            <td>
+                <h3>Plan</h3>
+                <ul>
+                    <li>Custom alarm tones</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <td>low (0-4)</td>
+            <td>
+                <h3>Consider</h3>
+                <ul>
+                    <li>Date</li>
+                    <li>Weather forecast</li>
+                </ul>
+            </td>
+            <td>
+                <h3>Drop from MVP</h3>
+                <ul>
+                    <li>Customisable clock faces</li>
+                </ul>
+            </td>
+        </tr>
+    </tbody>
+</table>
