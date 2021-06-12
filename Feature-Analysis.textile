@@ -24,7 +24,7 @@ h1. Feature List
         </tr>
         <tr>
             <td><strong>3</strong></td>
-            <td>Date</td>
+            <td>Date display</td>
             <td>3</td>
             <td>1</td>
         </tr>
@@ -96,7 +96,7 @@ h1. Decision Matrix
             <td>
                 <h3>Consider</h3>
                 <ul>
-                    <li>Date</li>
+                    <li>Date display</li>
                     <li>Weather forecast</li>
                 </ul>
             </td>
